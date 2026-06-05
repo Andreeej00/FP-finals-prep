@@ -8,6 +8,10 @@
 
 // return a new string with all vowels (any case) removed
 const removeVowels = str => str.replace(/[aeiou]/gi, "");
+// / -- / start and end of regex, [] - each letter for itself checked
+// g - apply to all occurences i - case insenstive, both lower and uppercase letter
+
+
 
 
 // Below this comment any modification is prohibited. 

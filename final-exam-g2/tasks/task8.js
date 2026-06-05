@@ -65,5 +65,10 @@ const Try = {
   }
 };
 
+function return5(){
+  return error;
+}
+console.log(Try.of(return5, "unsuccesful"))
+
 // Below this comment any modification is prohibited.
 module.exports = { Try };

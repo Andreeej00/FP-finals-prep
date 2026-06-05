@@ -4,10 +4,12 @@
 
 /*
     Usage example:
-* const curriedAnnounce = curry2f(announce);
-* const annaAnnounce = curriedAnnounce("Anna");
-* console.log(annaAnnounce("teaching")); // Anna is teaching
+* const curriedAnnounce = curry2f(announce/fn);
+* const annaAnnounce = curriedAnnounce("Anna/a");
+* console.log(annaAnnounce("teaching/b")); // Anna is teaching
 */
+
+
 
 // TODO
 

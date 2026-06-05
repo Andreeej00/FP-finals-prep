@@ -4,7 +4,7 @@
 // Create three string functions:
 
 //  trim(str) – removes leading and trailing whitespace
-//  capitalize(str) – capitalizes the first character of the string
+//  capitalize(str) – capitalizes the first character of the string 
 //  addGreeting(str) – adds "Hello, " in front of the string
 
 /*

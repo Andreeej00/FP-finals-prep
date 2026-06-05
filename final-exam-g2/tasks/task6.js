@@ -8,6 +8,9 @@
 *
 *? Example:
 *? freezeAndPrepend(0)([1, 2, 3]) → [0, 1, 2, 3]
+
+[1,2,3] => [4,1,2,3]
+arr[0] = 3 => [4,1,2,3] jer je freezovan
 */
 
 // TODO: Implement freezeAndPrepend

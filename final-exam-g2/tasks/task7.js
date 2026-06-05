@@ -15,9 +15,8 @@
 // TODO: Implement formatLog
 // delegate formatting to the given strategy function
 function formatLog(strategy, level, msg) {
-    return strategy(level, msg);
+    return strategy(level, msg); //fn(arg1, arg2)
 }
-
 
 // Below this comment any modification is prohibited.
 module.exports = { formatLog };

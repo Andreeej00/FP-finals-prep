@@ -1,6 +1,7 @@
 // ************ TASK DESCRIPTION ************
 
-/* (10 points) Write a function square(n) that returns the square of the number n. Create a higher-order function addLogging(fn) that:
+/* (10 points) Write a function square(n) that returns the square of the number n.
+    Create a higher-order function addLogging(fn) that:
     Accepts a function fn
     Returns a new function that:
     Logs the input arguments
