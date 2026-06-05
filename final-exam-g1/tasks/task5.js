@@ -18,18 +18,16 @@
 *  fib(1, {})  => 1
 */
 
+
 // TODO: Implement the function below
 
-function fib(n, memo = {}) {
+function fib(n , memo = {}) {
     if (n in memo) return memo[n]; // reuse already computed value
     if (n === 0) return 0;
     if (n === 1) return 1;
-    memo[n] = fib(n - 1, memo) + fib(n - 2, memo); // store before returning
+    memo[n] = fib(n - 1, memo) + fib(n - 2, memo); // store before returning 
     return memo[n];
 }
-
-
-
 
 // Below this comment any modification is prohibited.
 module.exports = fib;

@@ -11,14 +11,13 @@
 function sayHi(name, language){
     if (language === "Spanish") return `Hola ${name}!`;
     if (language === "French") return `Salut ${name}!`;
-    return `Hi ${name}!`; // default to English
+    return `Hi ${name}!`;
 }
+
+console.log(sayHi("Adnan", "English"))
 
 // fix the language first, then wait for the name
 const hiIn = language => name => sayHi(name, language);
-
-
-// TODO
 
 
 

@@ -14,7 +14,7 @@
 
 // Expected output: *PAY ATTENTION TO THE FORMAT OF THE LOGS AS THOSE ARE TESTED AS WELL*
 //* Divisible by 5: [10, 15]  
-//* After subtracting 2: [8, 13]  
+//* After subtracting 2: [8, 13]  21 / 2
 //* Average: 10.5  
 
 // TODO
@@ -27,7 +27,7 @@ const tap = label => x => {
   return x;
 };
 
-const pipe = (...fns) => x => fns.reduce((v, fn) => fn(v), x);
+const pipe = (...fns) => x => fns.reduce((v, fn) => fn(v), x); // x = input array
 
 const divisibleBy5 = arr => arr.filter(x => x%5 == 0);
 const substract2 = arr => arr.map(x => x-2);
@@ -43,7 +43,7 @@ const process = pipe(
   tap('Average:')
 );
 
-
+console.log(process([3, 7, 8, 10, 15]));
 
 
 

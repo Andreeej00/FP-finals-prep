@@ -20,7 +20,6 @@ loggedGreet("Alice");
 //Alice
 //Function returned: Hello, Alice!
 
-
 // TODO
 const greet = name => `Hello, ${name}!`;
 

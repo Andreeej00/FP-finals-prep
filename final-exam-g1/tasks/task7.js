@@ -16,10 +16,12 @@
 
 
 function operate(strategy, a, b){
-    return strategy(a,b);
+    return strategy(a,b); // fn(...args)
 }
 
+const sum = (a,b) => a+b;
 
+console.log(operate(sum,2,3));
 
 
 // Below this comment any modification is prohibited.
